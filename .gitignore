@@ -1,0 +1,81 @@
+# Python
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.pyc
+*.pyo
+*.pyd
+*.py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+.venv*/
+
+# Django specific
+*.log
+*.pot
+*.pyc
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+static_root/
+
+# Django migrations (опционально — лучше хранить!)
+# */migrations/*
+# !*/migrations/__init__.py
+
+# VS Code / PyCharm
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environments
+.env
+.env.local
+.env.*.local
+
+# Coverage and test reports
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+*.log
+.tox/
+.pytest_cache/
+junit.xml
+
+# mypy / pytype / pyright
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+.pyright/
+
+# Profiling
+.prof
+
+# Pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
+
+Tesseract-OCR/
+tesseract-traineddata/
